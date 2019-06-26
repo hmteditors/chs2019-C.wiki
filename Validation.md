@@ -20,7 +20,7 @@ Still in `sbt console`…
 
 - `:reset`
 - `:load scripts/mom2019.sc`
-- `validate("validate("urn:cite2:hmt:e3.v1:E3_224v")`
+- validate("urn:cite2:hmt:e3.v1:E3_224v")
 
 # Quit SBT
 
