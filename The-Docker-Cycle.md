@@ -3,7 +3,7 @@
 - `cd ~/Desktop/hmt-work` 
 - `docker restart hmt` 
 - `docker exec -ti hmt /bin/bash`
-- `cd chs2019-B`
+- `cd chs2019-C`
 
 # Re-Do Your Docker Setup From Scratch
 
