@@ -2,7 +2,7 @@
 
 - Do some work
 - Follow the instructions [here](https://github.com/hmteditors/chs2019-B/wiki/The-Docker-Cycle) to start up Docker. Those instructions end with…
-- `cd chs2019-B`
+- `cd chs2019-C`
 
 # Validate
 
